@@ -4,9 +4,14 @@ NERSC Software Installation
 
 Cori is used for production, as such, software is often available on Cori, but not necessarily on Edison.
 
-- **Quick start on Cori**
-     source /global/common/cori/contrib/lsst/lsstDM/setupStack-dc1-a.sh 
-     This will setup both lsst_apps and lsst_sims
+**Quick start on Cori**
+
+This will setup both lsst_apps and lsst_sims.
+
+.. code-block:: bash
+   :name: quick-setup-dmstack 
+
+   source /global/common/cori/contrib/lsst/lsstDM/setupStack-<Version>.sh [-v]
 
 DMStack
 ==================================
