@@ -2,9 +2,6 @@
 NERSC Software Installation
 ############################
 
-Software Installation Locations
-=================================
-
 .. note::
    Cori is used for production, as such, software is often available on Cori, but not necessarily on Edison.
 
@@ -12,11 +9,15 @@ DMStack
 ==================================
 Cori
 ----
+software directory: /global/common/cori/contrib/lsst/lsstDM 
 
 =======================  ============================================  =======================================
- Version                   /global/common/cori/contrib/lsst/lsstDM     Notes
+ Version                  Subdirectory & setup script                  Notes
 =======================  ============================================  =======================================
-twinkles_20170208        twinkles_20170208                             08 Feb 2017 
+twinkles_2017_02_08      twinkles_20170208                             08 Feb 2017 
+                                                                       obs_lsstSim branch [#]_ 
+                                                                       
+                                                                       
 dc1                      dc1                                           30 Jan 2017               
                          setupStack-dc1.sh                                          
 12_1 Twinkles Run 3.1a   v12_1                                         29 Nov 2016   
@@ -26,16 +27,31 @@ dc1                      dc1                                           30 Jan 20
 12_1                     v12_1                                         8 Nov 2016 Vanilla 12_1
 =======================  ============================================  =======================================
 
+
+
 Edison
 ------
-/global/common/edison/contrib/lsst
+software directory: /global/common/edison/contrib/lsst/lsstDM
 
 ============  ===============================================================  ===============================
-Version          Edison                                                         Notes
+Version         Subdirectory                                                    Notes
 ============  ===============================================================  ===============================
-12_1          /global/common/edison/contribu/lsst/lsstDM/v12_1                  8 Nov 2016 Vanilla 12_1
+12_1          v12_1                                                            8 Nov 2016 Vanilla 12_1
 ============  ===============================================================  ===============================
+
 
 
 phoSim
 ======
+
+===========  ==================================================  ===================================================
+ Version       Cori Directory                                     Edison Directory      
+===========  ==================================================  ===================================================
+ v3.6.1      /global/common/cori/contrib/lsst/phosim/v3.6.1
+ v3.6        /global/common/cori/contrib/lsst/phosim/v3.6          /global/common/edison/contrib/lsst/phosim/v3.6  
+===========  ==================================================  ===================================================  
+
+Detailed Notes
+================
+
+.. [#] New weekly allows us to use the simplified reference catalog access system. This greatly simplifies getting new reference catalogs into a data repository. The branch version of obs_lsstSim provides configs to allow both Level 1 and Level 2 processing to be done in the same repository. It also (hopefully) fixes a bug with coadd building for difference imaging. See: https://lsstc.slack.com/archives/desc-twinkles/p1486660909001130
