@@ -2,8 +2,11 @@
 NERSC Software Installation
 ############################
 
-.. note::
-   Cori is used for production, as such, software is often available on Cori, but not necessarily on Edison.
+Cori is used for production, as such, software is often available on Cori, but not necessarily on Edison.
+
+- **Quick start on Cori**
+     source /global/common/cori/contrib/lsst/lsstDM/setupStack-dc1-a.sh 
+     This will setup both lsst_apps and lsst_sims
 
 DMStack
 ==================================
@@ -14,11 +17,12 @@ software directory: /global/common/cori/contrib/lsst/lsstDM
 =======================  ============================================  =======================================
  Version                  Subdirectory & setup script                  Notes
 =======================  ============================================  =======================================
-twinkles_2017_02_08      twinkles_20170208                             08 Feb 2017 
+twinkles_2017_02_08_      twinkles_20170208                            08 Feb 2017 
                                                                        obs_lsstSim branch [#]_ 
-                                                                       
-                                                                       
-dc1                      dc1                                           30 Jan 2017               
+                                                                                                           
+dc1-a                    dc1                                           08 Feb 2017
+                         setupStack-dc1-a.sh                           obs_lsstSim branch [#]_
+dc1_                     dc1                                           30 Jan 2017               
                          setupStack-dc1.sh                                          
 12_1 Twinkles Run 3.1a   v12_1                                         29 Nov 2016   
                          setupStack-Run3.1-a.sh                        Update obsSim 12.1-20-g13741e2 
@@ -26,7 +30,6 @@ dc1                      dc1                                           30 Jan 20
                          setupStack-Run3.1.sh                          Update obsSim 12.1-10-g0a95c5d
 12_1                     v12_1                                         8 Nov 2016 Vanilla 12_1
 =======================  ============================================  =======================================
-
 
 
 Edison
@@ -40,6 +43,16 @@ Version         Subdirectory                                                    
 ============  ===============================================================  ===============================
 
 
+Setup for Bash Shell Users
+-----------------------------
+For Edison users, please replace "cori" with "edison" in the path below
+
+.. code-block:: bash
+   :name: setup-dmstack 
+
+   source /global/common/cori/contrib/lsst/lsstDM/setupStack-<Version>.sh [-v]
+
+
 
 phoSim
 ======
@@ -51,7 +64,24 @@ phoSim
  v3.6        /global/common/cori/contrib/lsst/phosim/v3.6          /global/common/edison/contrib/lsst/phosim/v3.6  
 ===========  ==================================================  ===================================================  
 
-Detailed Notes
+Setup for Bash Shell Users
+------------------------------------------
+For Edison users, please replace "cori" with "edison" in the path below.
+
+.. code-block:: bash
+   :name: setup-phosim 
+
+   source /global/common/cori/contrib/lsst/phosim//setupPhosim.sh
+
+Now the environment is set up to run any version of phosim available under its installation directory i.e.  v3.6.1
+
+
+Detailed Version Notes
 ================
 
 .. [#] New weekly allows us to use the simplified reference catalog access system. This greatly simplifies getting new reference catalogs into a data repository. The branch version of obs_lsstSim provides configs to allow both Level 1 and Level 2 processing to be done in the same repository. It also (hopefully) fixes a bug with coadd building for difference imaging. See: https://lsstc.slack.com/archives/desc-twinkles/p1486660909001130
+
+.. [#] The branch version of obs_lsstSim provides configs to allow both Level 1 and Level 2 processing to be done in the same repository. It also (hopefully) fixes a bug with coadd building for difference imaging.
+
+.. _twinkles_2017_02_08: https://sw.lsstcorp.org/eupspkg/tags/twinkles_2017_02_08.list
+.. _dc1: https://sw.lsstcorp.org/eupspkg/tags/dc1.list
