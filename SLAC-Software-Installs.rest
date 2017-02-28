@@ -1,0 +1,70 @@
+############################
+SLAC Software Installation
+############################
+
+**Quick start on SLAC Public rhel6-64
+
+This will setup both lsst_apps and lsst_sims.
+
+.. code-block:: bash
+   :name: quick-setup-dmstack 
+
+   source /nfs/farm/g/desc/u1/software/redhat6-x86_64-64bit-devtoolset-3/DMstack/setupStack-<Version>.sh [-v]
+
+DMStack
+==================================
+
+software directory: /nfs/farm/g/desc/u1/software/redhat6-x86_64-64bit-devtoolset-3/DMstack
+
+=======================  ============================================  =======================================
+ Version                  Subdirectory & setup script                  Notes
+=======================  ============================================  =======================================
+twinkles_2017_02_21       twinkles_20170221
+twinkles_2017_02_08_      twinkles_20170208                            08 Feb 2017 weekly build +
+                                                                       obs_lsstSim branch for coadd bugfix and
+                                                                       config for L1 & L2 using same repo [#]_ 
+dc1_                     dc1                                           30 Jan 2017               
+                         setupStack-dc1.sh                                       
+twinkles_2017-01-13      twinkles_2017-01-13
+=======================  ============================================  =======================================
+
+Setup for Bash Shell Users
+-----------------------------
+
+.. code-block:: bash
+   :name: setup-dmstack 
+
+   source /nfs/farm/g/desc/u1/software/redhat6-x86_64-64bit-devtoolset-3/DMstack/setupStack-<Version>.sh [-v]
+
+
+
+phoSim
+======
+
+===========  =============================================================================  
+ Version       Installation Directory                                       
+===========  =============================================================================  
+ v3.6.1      /nfs/farm/g/desc/u1/software/redhat6-x86_64-64bit-devtoolset-3/phoSim/v3.6.1
+ v3.6.0      /nfs/farm/g/desc/u1/software/redhat6-x86_64-64bit-devtoolset-3/phoSim/v3.6.0            
+===========  =============================================================================   
+
+Setup for Bash Shell Users
+------------------------------------------
+
+.. code-block:: bash
+   :name: setup-phosim 
+
+   source /nfs/farm/g/desc/u1/software/redhat6-x86_64-64bit-devtoolset-3/phoSim/setupPhosim.sh
+
+Now the environment is set up to run any version of phosim available under its installation directory i.e.  v3.6.1
+
+
+Detailed Version Notes
+================
+
+.. [#] New weekly allows us to use the simplified reference catalog access system. This greatly simplifies getting new reference catalogs into a data repository. The branch version of obs_lsstSim provides configs to allow both Level 1 and Level 2 processing to be done in the same repository. It also (hopefully) fixes a bug with coadd building for difference imaging. See: https://lsstc.slack.com/archives/desc-twinkles/p1486660909001130
+
+.. [#] The branch version of obs_lsstSim provides configs to allow both Level 1 and Level 2 processing to be done in the same repository. It also (hopefully) fixes a bug with coadd building for difference imaging.
+
+.. _twinkles_2017_02_08: https://sw.lsstcorp.org/eupspkg/tags/twinkles_2017_02_08.list
+.. _dc1: https://sw.lsstcorp.org/eupspkg/tags/dc1.list
