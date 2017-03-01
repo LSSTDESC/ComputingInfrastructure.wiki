@@ -72,6 +72,10 @@ phoSim
  v3.6        /global/common/cori/contrib/lsst/phosim/v3.6          /global/common/edison/contrib/lsst/phosim/v3.6  
 ===========  ==================================================  ===================================================  
 
+Note about SED Files
+---------------------
+SEDs were copied from the Winter 2016 DM stack "lsst_sims" collection.  These are needed to support Scott Daniel's instance catalog generation script for the DC1 project.
+
 Setup for Bash Shell Users
 ------------------------------------------
 For Edison users, please replace "cori" with "edison" in the path below.
