@@ -27,7 +27,7 @@ twinkles_2017_02_08_      twinkles_20170208                            08 Feb 20
                                                                        config for L1 & L2 using same repo [#]_ 
                                                                                                            
 dc1-a                    dc1                                           08 Feb 2017
-                         setupStack-dc1-a.sh                           obs_lsstSim twinkles_435 branch for coadd
+                         setupStack-dc1-a.sh                           obs_lsstSim twinkles_#435 branch for coadd
                                                                        bugfix and
                                                                        config for L1 & L2 using same repo [#]_
 dc1_                     dc1                                           30 Jan 2017               
