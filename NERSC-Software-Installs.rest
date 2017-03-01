@@ -68,7 +68,7 @@ phoSim
 ===========  ==================================================  ===================================================
  Version       Cori Directory                                     Edison Directory      
 ===========  ==================================================  ===================================================
- v3.6.1      /global/common/cori/contrib/lsst/phosim/v3.6.1
+ v3.6.1      /global/common/cori/contrib/lsst/phosim/v3.6.1        /global/common/edison/contrib/lsst/phosim/v3.6.1
  v3.6        /global/common/cori/contrib/lsst/phosim/v3.6          /global/common/edison/contrib/lsst/phosim/v3.6  
 ===========  ==================================================  ===================================================  
 
@@ -79,7 +79,7 @@ For Edison users, please replace "cori" with "edison" in the path below.
 .. code-block:: bash
    :name: setup-phosim 
 
-   source /global/common/cori/contrib/lsst/phosim//setupPhosim.sh
+   source /global/common/cori/contrib/lsst/phosim/setupPhosim.sh
 
 Now the environment is set up to run any version of phosim available under its installation directory i.e.  v3.6.1
 
