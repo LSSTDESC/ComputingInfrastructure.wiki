@@ -10,6 +10,7 @@ This will setup both lsst_apps and lsst_sims.
    :name: quick-setup-dmstack 
 
    source /nfs/farm/g/desc/u1/software/redhat6-x86_64-64bit-devtoolset-3/DMstack/setupStack-<Version>.sh [-v]
+**This instruction is incorrect.**  The setupStack-<Version>.sh files don't exist at slac.
 
 DMStack
 ==================================
@@ -19,7 +20,7 @@ software directory: /nfs/farm/g/desc/u1/software/redhat6-x86_64-64bit-devtoolset
 =======================  ============================================  =======================================
  Version                  Subdirectory & setup script                  Notes
 =======================  ============================================  =======================================
-twinkles_2017_02_21       twinkles_20170221
+twinkles_2017_02_21       twinkles_20170221                            galsim_bug-fix_
 twinkles_2017_02_08_      twinkles_20170208                            08 Feb 2017 weekly build +
                                                                        obs_lsstSim branch for coadd bugfix and
                                                                        config for L1 & L2 using same repo [#]_ 
@@ -68,3 +69,4 @@ Detailed Version Notes
 
 .. _twinkles_2017_02_08: https://sw.lsstcorp.org/eupspkg/tags/twinkles_2017_02_08.list
 .. _dc1: https://sw.lsstcorp.org/eupspkg/tags/dc1.list
+.. _galsim_bug-fix: https://github.com/GalSim-developers/GalSim/pull/867
