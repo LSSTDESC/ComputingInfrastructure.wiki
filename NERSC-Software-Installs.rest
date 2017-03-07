@@ -22,6 +22,10 @@ software directory: /global/common/cori/contrib/lsst/lsstDM
 =======================  ============================================  =======================================
  Version                  Subdirectory & setup script                  Notes
 =======================  ============================================  =======================================
+v13_0-a                   v13_0                                        06 Mar 2017 v13_0 plus branched
+                          setupStack-13_0-a.sh                         obs_lsstSim 2017.02.08.twinkles-1-g480d760
+v13_0_                    v13_0                                        06 Mar 2017 vanilla v13_0 release
+                          setupStack-13_0.sh
 twinkles_2017_02_08_      twinkles_20170208                            08 Feb 2017 weekly build +
                                                                        obs_lsstSim branch for coadd bugfix and
                                                                        config for L1 & L2 using same repo [#]_ 
@@ -97,3 +101,4 @@ Detailed Version Notes
 
 .. _twinkles_2017_02_08: https://sw.lsstcorp.org/eupspkg/tags/twinkles_2017_02_08.list
 .. _dc1: https://sw.lsstcorp.org/eupspkg/tags/dc1.list
+.. _v13_0: https://sw.lsstcorp.org/eupspkg/tags/v13_0.list
