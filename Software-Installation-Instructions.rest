@@ -15,6 +15,8 @@ Installation from Source for tags >= v13_0
 
 Installation of code from a branched module using obs_lsstSim and branch twinkles_#435 as an example
 
+First make sure to set up your environment for whatever tag of DMstack you wish to build against. Then, in a separate directory, outside of DMstack, checkout the module and build as follows:
+
 .. code-block:: bash
   :name: dm-branch-install
 
@@ -26,3 +28,9 @@ Installation of code from a branched module using obs_lsstSim and branch twinkle
     scons install
     scons declare  # Note the tag associated with this branch and use it below in the following command 
     setup obs_lsstSim 2017.02.08.twinkles-1-g480d760 -t <original DM tag>
+
+Example setup DM script at NERSC
+
+.. code-block:: bash
+  ::name: dm-setup-nersc
+
