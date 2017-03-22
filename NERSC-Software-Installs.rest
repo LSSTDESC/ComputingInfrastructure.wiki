@@ -25,8 +25,8 @@ software directory: /global/common/cori/contrib/lsst/lsstDM
 v13_0_b                   v13_0                                        10 Mar 2017 v13_0 plus branched
                           setupStack-13_0_b.sh                         obs_lsstSim 2017.02.08.twinkles-2-g89ee635
                                                                        “fixes” the bright star problem and turns 
-                                                                       on cmodel for single epoch processing
-                                                                       Commit:
+                                                                       on cmodel for single epoch processing.
+                                                                       git Commit:
                                                                        b051dae843de81d53a876bb433f4215eb8f81fe2
 v13_0-a                   v13_0                                        06 Mar 2017 v13_0 plus branched
                           setupStack-13_0-a.sh                         obs_lsstSim 2017.02.08.twinkles-1-g480d760
