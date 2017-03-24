@@ -60,6 +60,16 @@ software directory: /global/common/edison/contrib/lsst/lsstDM
 ============  ===========================================  ==================================================
 Version         Subdirectory & Setup Script                                     Notes
 ============  ===========================================  ==================================================
+v13_0_b        v13_0                                       10 Mar 2017 v13_0 plus branched
+               setupStack-13_0_b.sh                        obs_lsstSim 2017.02.08.twinkles-2-g89ee635
+                                                           “fixes” the bright star problem and turns 
+                                                           on cmodel for single epoch processing.
+                                                           Turn on CModel in charImage.
+                                                           Use same overrides as obs_subaru.
+                                                           git Commit:
+                                                           b051dae843de81d53a876bb433f4215eb8f81fe2
+v13_0_         v13_0                                       06 Mar 2017 vanilla v13_0 release
+               setupStack-13_0.sh
 dc1-a          dc1                                         08 Feb 2017
                setupStack-dc1-a.sh                         obs_lsstSim twinkles_#435 branch for coadd
                                                            bugfix and config for L1 & L2 using same repo [2]_
