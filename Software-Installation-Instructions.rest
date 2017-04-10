@@ -34,3 +34,6 @@ Example setup DM script at NERSC
 .. code-block:: bash
   ::name: dm-setup-nersc
 
+References
+
+https://lsst-web.ncsa.illinois.edu/~swinbank/changelog_weekly.html
