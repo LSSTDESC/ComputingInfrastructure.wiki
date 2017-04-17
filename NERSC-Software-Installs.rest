@@ -22,6 +22,15 @@ software directory: /global/common/cori/contrib/lsst/lsstDM
 =======================  ============================================  =========================================
  Version                  Subdirectory & setup script                  Notes
 =======================  ============================================  =========================================
+v13_0_c                   v13_0                                        17 Apr 2017 v13_0 plus branched 
+                                                                       obs_lsstSim
+                                                                       Updates makeDiscreteSkyMap_deep.py to use
+                                                                       a bigger patch size so rotationally
+                                                                       dithered chips fit in one patch.
+                                                                       Updates makeDiscreteSkyMap_goodSeeing.py
+                                                                       Use a larger patch size to prevent single
+                                                                       chips from being split over several 
+                                                                       patches.
 v13_0_b                   v13_0                                        10 Mar 2017 v13_0 plus branched
                           setupStack-13_0_b.sh                         obs_lsstSim 2017.02.08.twinkles-2-g89ee635
                                                                        “fixes” the bright star problem and turns 
