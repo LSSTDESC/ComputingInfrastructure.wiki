@@ -22,6 +22,8 @@ software directory: /global/common/cori/contrib/lsst/lsstDM
 =======================  ============================================  =========================================
  Version                  Subdirectory & setup script                  Notes
 =======================  ============================================  =========================================
+v13_0_DC1_noise_fix       v13_0                                        29 Jun 2017 v13_0 plus branched
+                          setupStack-13_0_DC1_noise_fix.sh             obs_lsstSim `DC1_noise_hack <https://github.com/lsst/obs_lsstSim/compare/DC1_noise_hack>`_
 v13_0_c                   v13_0                                        17 Apr 2017 v13_0 plus branched 
                                                                        obs_lsstSim
                                                                        Updates makeDiscreteSkyMap_deep.py to use
