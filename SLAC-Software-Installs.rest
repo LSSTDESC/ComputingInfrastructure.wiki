@@ -4,13 +4,10 @@ SLAC Software Installation
 
 **Quick start on SLAC Public rhel6-64
 
-This will setup both lsst_apps and lsst_sims.
-
 .. code-block:: bash
    :name: quick-setup-dmstack 
 
-   source /nfs/farm/g/desc/u1/software/redhat6-x86_64-64bit-devtoolset-3/DMstack/setupStack-<Version>.sh [-v]
-**This instruction is incorrect.**  The setupStack-<Version>.sh files don't exist at slac.
+   source /nfs/farm/g/desc/u1/software/redhat6-x86_64-64bit-devtoolset-3/DMstack/<verion>/loadLSST.bash
 
 DMStack
 ==================================
@@ -20,6 +17,7 @@ software directory: /nfs/farm/g/desc/u1/software/redhat6-x86_64-64bit-devtoolset
 =======================  ============================================  =======================================
  Version                  Subdirectory & setup script                  Notes
 =======================  ============================================  =======================================
+w_2017_26_py3             w_2017_26_py3                                weekly using python 3
 twinkles_2017_02_21       twinkles_20170221                            galsim_bug-fix_
 twinkles_2017_02_08_      twinkles_20170208                            08 Feb 2017 weekly build +
                                                                        obs_lsstSim branch for coadd bugfix and
