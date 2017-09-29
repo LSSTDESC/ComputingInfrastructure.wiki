@@ -11,6 +11,7 @@ Installation from Source for tags >= v13_0
     bash newinstall.sh
     source loadLSST.bash
     eups distrib install -t <tag> lsst_distrib --nolocks
+    eups distrib install -t <tag> lsst_sims --nolocks
     echo 'hooks.config.site.lockDirectoryBase = None' >> site/startup.py
 
 Installation of code from a branched module using obs_lsstSim and branch twinkles_#435 as an example
