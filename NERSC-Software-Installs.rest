@@ -4,6 +4,8 @@ NERSC Software Installation
 
 Cori is used for production, as such, software is often available on Cori, but not necessarily on Edison.
 
+See here for phosim_
+
 **Quick start on Cori**
 
 This will setup both lsst_apps and lsst_sims.
@@ -102,13 +104,15 @@ For Edison users, please replace "cori" with "edison" in the path below
    source /global/common/cori/contrib/lsst/lsstDM/setupStack-<Version>.sh [-v]
 
 
-
+.. _phosim:
 phoSim
 ======
 
 ===========  ==================================================  ===================================================
  Version       Cori Directory                                     Edison Directory      
 ===========  ==================================================  ===================================================
+ v3.7        Available in multiple flavors                                                                
+             /global/common/software/lsst/cori-haswell-gcc/v3.7                                                                                                                                           
  v3.6.1      /global/common/cori/contrib/lsst/phosim/v3.6.1        /global/common/edison/contrib/lsst/phosim/v3.6.1
  v3.6        /global/common/cori/contrib/lsst/phosim/v3.6          /global/common/edison/contrib/lsst/phosim/v3.6  
 ===========  ==================================================  ===================================================  
