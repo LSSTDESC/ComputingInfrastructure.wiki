@@ -108,15 +108,15 @@ For Edison users, please replace "cori" with "edison" in the path below
 phoSim
 ======
 
-===========  =========================================================  
+===========  =============================================  
  Version      Cori Directory                                         
               /global/common/software/lsst/                                      
-===========  =========================================================  
- v3.7        Available in multiple flavors                       
-             cori-haswell-gcc/v3.7      
-             cori-haswell-intel/v3.7     
-             cori-knl-gcc/v3.7 
-===========  =========================================================         
+===========  ============================================= 
+ v3.7        Available in multiple flavors                                              
+             cori-haswell-gcc   
+             cori-haswell-intel     
+             cori-knl-gcc
+===========  =============================================         
 
 ============  ====================================================   ===================================================
  Version       Old Cori Directory                                         Old Edison Directory      
