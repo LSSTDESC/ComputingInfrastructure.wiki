@@ -108,15 +108,20 @@ For Edison users, please replace "cori" with "edison" in the path below
 phoSim
 ======
 
-===========  ====================================================   ===================================================
- Version       Cori Directory                                         Edison Directory      
-===========  ====================================================   ===================================================
- v3.7        Available in multiple flavors                                                               
-             /global/common/software/lsst/cori-haswell-gcc/v3.7                          
-             /global/common/software/lsst/cori-knl-gcc/v3.7                                                   
-             /global/common/software/lsst/cori-haswell-intel/v3.7                                                                                                                                                                         
- v3.6.1      /global/common/cori/contrib/lsst/phosim/v3.6.1         /global/common/edison/contrib/lsst/phosim/v3.6.1
-===========  ====================================================   ===================================================  
+===========  =========================================================  
+ Version       Cori Directory                                      
+===========  =========================================================  
+ v3.7        Available in multiple flavors                       
+             /global/common/software/lsst/cori-haswell-gcc/v3.7      
+             /global/common/software/lsst/cori-haswell-intel/v3.7     
+             /global/common/software/lsst/cori-knl-gcc/v3.7 
+===========  =========================================================         
+
+============  ====================================================   ===================================================
+ Version       Old Cori Directory                                         Old Edison Directory      
+============  ====================================================   ===================================================                                                                                                                                                                
+ v3.6.1       /global/common/cori/contrib/lsst/phosim/v3.6.1         /global/common/edison/contrib/lsst/phosim/v3.6.1
+============  ====================================================   ===================================================  
 
 Note about SED Files
 ---------------------
