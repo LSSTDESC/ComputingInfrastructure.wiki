@@ -1,0 +1,2 @@
+jupyter-dev is an experimental resource provided by NERSC. See: http://www.nersc.gov/users/data-analytics/data-analytics-2/jupyter-and-rstudio/
+For DESC we will often want to utilize our own conda environment within jupyter.  This requires setting up the environment correctly.  What follows is a simple example.
