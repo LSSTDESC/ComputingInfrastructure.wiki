@@ -1,6 +1,12 @@
 jupyter-dev is an experimental resource provided by NERSC. 
 we will often want to utilize our own conda environment within jupyter.  This requires setting up the environment correctly.  What follows is a simple example.
 
+Setting up a kernel spec file
+-----------------------------
+
+Log onto cori and then
+
+
 Starting up jupiter-dev
 ---------------------
 Point your browser to jupyter-dev.nersc.gov
