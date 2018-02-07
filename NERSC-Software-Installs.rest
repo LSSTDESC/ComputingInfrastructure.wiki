@@ -1,7 +1,3 @@
-############################
-NERSC Software Installation
-############################
-
 Cori is used for production, as such, software is often available on Cori, but not necessarily on Edison.
 
 See here for phosim_
