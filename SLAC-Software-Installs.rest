@@ -1,7 +1,3 @@
-############################
-SLAC Software Installation
-############################
-
 **Quick start on SLAC Public rhel6-64
 
 .. code-block:: bash
