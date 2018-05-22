@@ -5,7 +5,7 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - pip install camb
 - pip install fast3tree
 - pip install fitsio
-- conda install -c condo-forge healpy
+- pip install healpy
 - pip install https://bitbucket.org/yymao/helpers/get/master.zip
 - conda install markupsafe
 - conda install nose
