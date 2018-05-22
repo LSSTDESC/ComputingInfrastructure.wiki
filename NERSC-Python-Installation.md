@@ -10,7 +10,8 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - conda install markupsafe
 - conda install nose
 - pip install parsl
-- conda install -c conda-forge pymssql
+- pip install pymssql
+* * export PYMSSQL_BUILD_WITH_BUNDLED_FREETDS=1  (avoid conda-forge) http://www.pymssql.org/en/stable/freetds.html 
 - conda install scikit-learn
 - pip install tables
 - pip install TreeCorr
