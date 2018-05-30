@@ -17,6 +17,7 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - pip install TreeCorr
 - pip install https://github.com/LSSTDESC/descqa/archive/v2.0.0-0.6.0.tar.gz
 - pip install https://github.com/LSSTDESC/gcr-catalogs/archive/v0.7.4.tar.gz
+- pip install corner  (ref: http://corner.readthedocs.io/en/latest/install.html)
 
 
 
