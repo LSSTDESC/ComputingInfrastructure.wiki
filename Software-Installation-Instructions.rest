@@ -14,6 +14,17 @@ Installation from Source for tags >= v13_0
     eups distrib install -t <tag> lsst_sims --nolocks
     echo 'hooks.config.site.lockDirectoryBase = None' >> site/startup.py
 
+Additional data files for sims stellar variability mode
+
+.. code-block:: bash
+   :name: stellar-data
+
+    chmod u+x w.2018.09_sims2.6.0/stack/miniconda3-4.3.21-10a4fa6/Linux64/sims_catUtils/2.6.0.sims/support_scripts/get_kepler_light_curves.sh
+    w.2018.09_sims2.6.0/stack/miniconda3-4.3.21-10a4fa6/Linux64/sims_catUtils/2.6.0.sims/support_scripts/get_kepler_light_curves.sh
+    chmod u+x w.2018.09_sims2.6.0/stack/miniconda3-4.3.21-10a4fa6/Linux64/sims_catUtils/2.6.0.sims/support_scripts/get_mdwarf_flares.sh
+    w.2018.09_sims2.6.0/stack/miniconda3-4.3.21-10a4fa6/Linux64/sims_catUtils/2.6.0.sims/support_scripts/get_mdwarf_flares.sh
+
+
 Installation of code from a branched module using obs_lsstSim and branch twinkles_#435 as an example
 
 First make sure to set up your environment for whatever tag of DMstack you wish to build against. Then, in a separate directory, outside of DMstack, checkout the module and build as follows:
