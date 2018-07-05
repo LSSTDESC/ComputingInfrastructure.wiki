@@ -19,7 +19,7 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - pip install https://github.com/LSSTDESC/gcr-catalogs/archive/v0.7.8.tar.gz
 - pip install corner  (ref: http://corner.readthedocs.io/en/latest/install.html)
 - pip install pyccl==0.3.2 (make sure gcc for the stack is enabled)
-
+- pip install https://github.com/yymao/FoFCatalogMatching/archive/v0.1.0.tar.gz
 
 
 Note we also need ipython and jupyter, but those are installed as dependencies of parsl
