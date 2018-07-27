@@ -28,7 +28,7 @@ Note we also need ipython and jupyter, but those are installed as dependencies o
 
 # Environments
 
-root
-stack - test environment which is a clone of the root used to test installation of new packages
-parsl-latest - clone copy of root with latest parsl release
-clmassmod - test env for the clmassmod group
+- root
+- stack - test environment which is a clone of the root used to test installation of new packages
+- parsl-latest - clone copy of root with latest parsl release
+- clmassmod - test env for the clmassmod group
