@@ -21,6 +21,7 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - pip install pyccl==0.3.4 (make sure gcc for the stack is enabled)
 - pip install https://github.com/yymao/FoFCatalogMatching/archive/v0.1.0.tar.gz
 - pip install git+https://github.com/msimet/Stile (currently 0.1)
+- https://github.com/LSSTDESC/CatalogMatcher  python setup.py install
 
 
 Note we also need ipython and jupyter, but those are installed as dependencies of parsl
