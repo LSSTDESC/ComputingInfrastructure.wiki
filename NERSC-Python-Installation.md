@@ -25,3 +25,10 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 
 
 Note we also need ipython and jupyter, but those are installed as dependencies of parsl
+
+# Environments
+
+root
+stack - test environment which is a clone of the root used to test installation of new packages
+parsl-latest - clone copy of root with latest parsl release
+clmassmod - test env for the clmassmod group
