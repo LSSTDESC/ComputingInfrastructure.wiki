@@ -22,6 +22,7 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - pip install https://github.com/yymao/FoFCatalogMatching/archive/v0.1.0.tar.gz
 - pip install git+https://github.com/msimet/Stile (currently 0.1)
 - https://github.com/LSSTDESC/CatalogMatcher  python setup.py install
+- pip install scikit-image
 
 
 Note we also need ipython and jupyter, but those are installed as dependencies of parsl
