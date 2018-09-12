@@ -16,7 +16,7 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - pip install tables
 - pip install TreeCorr
 - pip install https://github.com/LSSTDESC/descqa/archive/v2.0.0-0.6.0.tar.gz
-- pip install https://github.com/LSSTDESC/gcr-catalogs/archive/v0.8.1.tar.gz
+- pip install https://github.com/LSSTDESC/gcr-catalogs/archive/v0.9.0.tar.gz
 - pip install corner  (ref: http://corner.readthedocs.io/en/latest/install.html)
 - pip install pyccl==0.3.4 (make sure gcc for the stack is enabled)
 - pip install https://github.com/yymao/FoFCatalogMatching/archive/v0.1.0.tar.gz
