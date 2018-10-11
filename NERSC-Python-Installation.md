@@ -9,12 +9,12 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - pip install https://bitbucket.org/yymao/helpers/get/master.zip
 - conda install markupsafe
 - conda install nose
-- pip install parsl
+- pip install parsl==0.5.1
 - pip install pymssql
 * * export PYMSSQL_BUILD_WITH_BUNDLED_FREETDS=1  (avoid conda-forge) http://www.pymssql.org/en/stable/freetds.html 
 - conda install scikit-learn
 - pip install tables
-- pip install TreeCorr
+- pip install TreeCorr==3.3.7
 - pip install https://github.com/LSSTDESC/descqa/archive/v2.0.0-0.6.0.tar.gz
 - pip install https://github.com/LSSTDESC/gcr-catalogs/archive/v0.9.0.tar.gz
 - pip install corner  (ref: http://corner.readthedocs.io/en/latest/install.html)
