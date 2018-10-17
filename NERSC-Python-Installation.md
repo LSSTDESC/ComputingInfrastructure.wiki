@@ -26,6 +26,21 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 
 
 Note we also need ipython and jupyter, but those are installed as dependencies of parsl
+### MWV request:
+
+Here are pip-installed Python libraries that are being used in the data access and visualization:
+
+bokeh
+dask
+dask.distributed
+datashader
+fastparquet
+google-cloud-bigquery
+holoviews
+pyarrow
+ipywidgets
+
+It would be nice, but not necessary to install `fastparquet` and `pyarrow` with snappy compression.
 
 # Environments
 
