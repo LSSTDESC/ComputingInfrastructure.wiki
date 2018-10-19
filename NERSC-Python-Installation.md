@@ -6,7 +6,7 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - pip install fast3tree
 - pip install fitsio
 - pip install healpy
-- pip install https://bitbucket.org/yymao/helpers/get/master.zip
+- pip install https://bitbucket.org/yymao/helpers/get/v0.3.1.zip
 - conda install markupsafe
 - conda install nose
 - pip install parsl==0.5.1
@@ -15,8 +15,8 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - conda install scikit-learn
 - pip install tables
 - pip install TreeCorr==3.3.7
-- pip install https://github.com/LSSTDESC/descqa/archive/v2.0.0-0.6.0.tar.gz
-- pip install https://github.com/LSSTDESC/gcr-catalogs/archive/v0.9.0.tar.gz
+- pip install https://github.com/LSSTDESC/descqa/archive/v2.0.0-0.7.0.tar.gz
+- pip install https://github.com/LSSTDESC/gcr-catalogs/archive/v0.9.1.tar.gz
 - pip install corner  (ref: http://corner.readthedocs.io/en/latest/install.html)
 - pip install pyccl==0.3.4 (make sure gcc for the stack is enabled)
 - pip install https://github.com/yymao/FoFCatalogMatching/archive/v0.1.0.tar.gz
