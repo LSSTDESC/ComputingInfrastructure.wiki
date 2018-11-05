@@ -9,7 +9,7 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - pip install https://bitbucket.org/yymao/helpers/get/v0.3.1.zip
 - conda install markupsafe
 - conda install nose
-- pip install parsl==0.5.1
+- pip install parsl==0.5.2
 - pip install pymssql
 * * export PYMSSQL_BUILD_WITH_BUNDLED_FREETDS=1  (avoid conda-forge) http://www.pymssql.org/en/stable/freetds.html 
 - conda install scikit-learn
