@@ -25,6 +25,7 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - https://github.com/LSSTDESC/CatalogMatcher  python setup.py install
 - pip install scikit-image
 - pip install https://github.com/LSSTDESC/desc-dc2-dm-data/releases/tag/v0.1.0
+- pip install emcee
 
 
 Note we also need ipython and jupyter, but those are installed as dependencies of parsl
