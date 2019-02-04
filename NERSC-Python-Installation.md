@@ -26,6 +26,7 @@ Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsst
 - pip install scikit-image
 - pip install https://github.com/LSSTDESC/desc-dc2-dm-data/releases/tag/v0.1.0
 - pip install emcee
+- pip install psycopg2==2.7.5 (PostgreSQL API, stick with 2.7.5 to support NERSC version of PostgreSQL)
 
 
 Note we also need ipython and jupyter, but those are installed as dependencies of parsl
