@@ -1,5 +1,10 @@
 # DM stack 
-Using the conda list available in the [lsstsw repo](https://github.com/lsst/lsstsw/blob/master/etc/conda3_packages-linux-64.txt)
+
+Install miniconda based on the version installed via [newinstall.sh](https://github.com/lsst/lsst/tree/master/scripts)
+
+`bash Miniconda3-4.5.12-Linux-x86_64.sh -b -p /global/common/software/lsst/common/miniconda/py3-4.5.12`
+
+Using the conda list available in the [scipipe_conda_env repo](https://github.com/lsst/scipipe_conda_env/blob/master/etc/conda3_packages-linux-64.yml)
 
 # Additional Items
 - pip install camb
