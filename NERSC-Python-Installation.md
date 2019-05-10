@@ -19,7 +19,7 @@ Using the conda list available in the [scipipe_conda_env repo](https://github.co
 * * export PYMSSQL_BUILD_WITH_BUNDLED_FREETDS=1  (avoid conda-forge) http://www.pymssql.org/en/stable/freetds.html 
 - conda install scikit-learn
 - pip install tables
-- pip install TreeCorr==3.3.7
+- pip install TreeCorr==4.0.1  (3.3.7 DC2 Run1.2 env)
 - pip install https://github.com/LSSTDESC/descqa/archive/v2.0.0-0.7.0.tar.gz
 - pip install https://github.com/LSSTDESC/gcr-catalogs/archive/v0.10.1.tar.gz
 - pip install GCR==0.8.7
