@@ -26,7 +26,7 @@ Using the conda list available in the [scipipe_conda_env repo](https://github.co
 - pip install corner  (ref: http://corner.readthedocs.io/en/latest/install.html)
 - pip install pyccl==1.0.0 (make sure gcc for the stack is enabled)
 - pip install https://github.com/yymao/FoFCatalogMatching/archive/v0.1.0.tar.gz
-- pip install git+https://github.com/msimet/Stile (currently 0.1)
+- pip install https://github.com/msimet/Stile/archive/v0.1.tar.gz (currently 0.1)
 - https://github.com/LSSTDESC/CatalogMatcher  python setup.py install
 - pip install scikit-image (now part of DM installation)
 - pip install https://github.com/LSSTDESC/desc-dc2-dm-data/releases/tag/v0.1.0
