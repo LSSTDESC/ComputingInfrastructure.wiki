@@ -11,7 +11,7 @@ Using the conda list available in the [scipipe_conda_env repo](https://github.co
 - pip install fast3tree
 - pip install fitsio
 - pip install healpy
-- pip install https://bitbucket.org/yymao/helpers/get/v0.3.1.zip
+- pip install https://bitbucket.org/yymao/helpers/get/v0.3.2.tar.gz (v0.3.1 for Run1.2 releases)
 - conda install markupsafe
 - conda install nose
 - pip install parsl==0.7.2
