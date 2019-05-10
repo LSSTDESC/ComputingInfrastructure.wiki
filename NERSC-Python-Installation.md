@@ -28,7 +28,7 @@ Using the conda list available in the [scipipe_conda_env repo](https://github.co
 - pip install https://github.com/yymao/FoFCatalogMatching/archive/v0.1.0.tar.gz
 - pip install git+https://github.com/msimet/Stile (currently 0.1)
 - https://github.com/LSSTDESC/CatalogMatcher  python setup.py install
-- pip install scikit-image
+- pip install scikit-image (now part of DM installation)
 - pip install https://github.com/LSSTDESC/desc-dc2-dm-data/releases/tag/v0.1.0
 - pip install emcee
 - pip install psycopg2==2.7.5 (PostgreSQL API, stick with 2.7.5 to support NERSC version of PostgreSQL)
