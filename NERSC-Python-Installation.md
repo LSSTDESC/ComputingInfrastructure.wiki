@@ -31,7 +31,7 @@ Using the conda list available in the [scipipe_conda_env repo](https://github.co
 - pip install scikit-image
 - pip install https://github.com/LSSTDESC/desc-dc2-dm-data/archive/v0.1.0.tar.gz
 - pip install emcee
-- pip install psycopg2==2.7.5 (PostgreSQL API, stick with 2.7.5 to support NERSC version of PostgreSQL)
+- pip install psycopg2== 2.8.2 (latest) 2.7.5 Run1.2 PostgreSQL API, stick with 2.7.5 to support NERSC version of PostgreSQL)
 
 
 Note we also need ipython and jupyter, but those are installed as dependencies of parsl
