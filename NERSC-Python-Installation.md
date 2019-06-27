@@ -21,7 +21,7 @@ Using the conda list available in the [scipipe_conda_env repo](https://github.co
 - pip install tables
 - pip install TreeCorr==4.0.1  (3.3.7 DC2 Run1.2 env)
 - pip install https://github.com/LSSTDESC/descqa/archive/v2.0.0-0.7.0.tar.gz
-- pip install https://github.com/LSSTDESC/gcr-catalogs/archive/v0.10.1.tar.gz
+- pip install https://github.com/LSSTDESC/gcr-catalogs/archive/v0.11.0.tar.gz
 - pip install GCR==0.8.7
 - pip install corner  (ref: http://corner.readthedocs.io/en/latest/install.html)
 - pip install pyccl==1.0.0 (make sure gcc for the stack is enabled)
