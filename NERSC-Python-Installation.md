@@ -14,7 +14,7 @@ Using the conda list available in the [scipipe_conda_env repo](https://github.co
 - pip install https://bitbucket.org/yymao/helpers/get/v0.3.2.tar.gz (v0.3.1 for Run1.2 releases)
 - conda install markupsafe
 - conda install nose
-- pip install parsl==0.7.2
+- pip install parsl==0.8.0
 - pip install pymssql
 * * export PYMSSQL_BUILD_WITH_BUNDLED_FREETDS=1  (avoid conda-forge) http://www.pymssql.org/en/stable/freetds.html 
 - conda install scikit-learn
